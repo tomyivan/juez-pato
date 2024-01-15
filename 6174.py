@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 #Problem A: 6174
 def unificar(n):
     x=''
